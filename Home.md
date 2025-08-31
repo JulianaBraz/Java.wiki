@@ -1,5 +1,5 @@
 Welcome to the Java wiki! 
 
-CONTINUE...
+'CONTINUE...'
 
 Vá para Exercícios e depois para Simulado
